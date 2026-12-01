@@ -48,27 +48,11 @@
 // remember to change the defines in the pulp.h as well to be coherent with this approach
 //`define DEM_PER_BEFORE_TCDM_TS
 
-// Default JTAG ID code type
-typedef struct packed {
-  bit [ 3:0]  version;
-  bit [15:0]  part_num;
-  bit [10:0]  manufacturer;
-  bit         _one;
-} jtag_idcode_t;
-
-// PULP Platform manufacturer and default PulpOpen part number
-localparam bit [10:0] JtagPulpManufacturer  = 11'h6d9;
-localparam bit [15:0] JtagPulpOpenPartNum   = 16'hc5e5;
-localparam bit [ 3:0] JtagPulpOpenVersion   = 4'h1;
-localparam jtag_idcode_t PulpOpenIdCode = '{
-  _one          : 1,
-  manufacturer  : JtagPulpManufacturer,
-  part_num      : JtagPulpOpenPartNum,
-  version       : JtagPulpOpenVersion
-};
-
-// JTAG
-`define DMI_JTAG_IDCODE PulpOpenIdCode
+// JTAG ID code. Kept as a plain literal (no typedef/localparam) so this header
+// declares nothing in $unit and can be included from several files/units.
+// Fields: {version = 4'h1, part_num = 16'hc5e5 (PulpOpen),
+//          manufacturer = 11'h6d9 (PULP Platform), _one = 1'b1}
+`define DMI_JTAG_IDCODE 32'h1C5E5DB3
 
 
 
@@ -112,8 +96,10 @@ localparam jtag_idcode_t PulpOpenIdCode = '{
 `define NB_CLUSTERS   1
 `define NB_CORES      8
 `define NB_DMAS       4
+`define NB_EXT        4
 `define NB_MPERIPHS   1
 `define NB_SPERIPHS   12
+`define DMA_USE_HWPE_PORT 0
 //`define REMAP_ADDRESS
 
 `define GPIO_NUM     64 

@@ -108,7 +108,7 @@ packages:
     dependencies:
     - common_cells
   cluster_peripherals:
-    revision: 51b2ea91753405e3afab4392044f15250e308ffe
+    revision: 93dbbeac4e7f981627f7842d21341dfcbcba79a3
     version: null
     source:
       Git: https://github.com/pulp-platform/cluster_peripherals.git
@@ -180,10 +180,10 @@ packages:
       Git: https://github.com/pulp-platform/generic_FLL.git
     dependencies: []
   hci:
-    revision: 3e63936991569d0b1e315d6914478937b37bb338
-    version: null
+    revision: 384e80b131653ab7d68058cdc1a01f4fa36bf7eb
+    version: 2.6.3
     source:
-      Git: https://github.com/FondazioneChipsIT/hci.git
+      Git: https://github.com/pulp-platform/hci.git
     dependencies:
     - cluster_interconnect
     - common_cells
@@ -219,8 +219,8 @@ packages:
     - hwpe-ctrl
     - hwpe-stream
   hwpe-stream:
-    revision: b3d33afdd27e79bcda1348d0ab5f4afd52c03106
-    version: 1.9.0
+    revision: 05cb8303693065812e9d6bfe10976220fb455666
+    version: 1.10.0
     source:
       Git: https://github.com/pulp-platform/hwpe-stream.git
     dependencies:
