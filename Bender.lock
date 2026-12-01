@@ -108,7 +108,7 @@ packages:
     dependencies:
     - common_cells
   cluster_peripherals:
-    revision: 93dbbeac4e7f981627f7842d21341dfcbcba79a3
+    revision: 0bc46ad6ff05dd21f6734565f3c66923d722fc2f
     version: null
     source:
       Git: https://github.com/pulp-platform/cluster_peripherals.git
@@ -270,7 +270,7 @@ packages:
     dependencies:
     - common_cells
   neureka:
-    revision: 2e076f7d25cdfba38821ee95595bb27aec53c764
+    revision: 9edd85ed16861a9b85eabbe87454bd3bdf73c69c
     version: null
     source:
       Git: https://github.com/pulp-platform/neureka.git
@@ -296,7 +296,7 @@ packages:
     dependencies:
     - axi_slice
   pulp_cluster:
-    revision: 2703216195b8cfc60f1187d3df67366e431d89a8
+    revision: dedc8bc491f96bd2eff718c74b8e436d2fa76d1c
     version: null
     source:
       Git: https://github.com/FondazioneChipsIT/pulp_cluster.git
@@ -367,7 +367,7 @@ packages:
     - udma_sdio
     - udma_uart
   redmule:
-    revision: dbcba6b1efda24dc909ebdd4ace132f798c8c12b
+    revision: 466bc59a9c5b263b08535a8e6f1d0637a9bcff34
     version: null
     source:
       Git: https://github.com/pulp-platform/redmule.git
