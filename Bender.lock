@@ -129,10 +129,10 @@ packages:
       Git: https://github.com/pulp-platform/common_verification.git
     dependencies: []
   cv32e40p:
-    revision: 1a93f340e9dadb9f7c8c471f27a40932c8b1c62e
+    revision: accbdfdc0ec8810ffd62a7e06f73502ac41aec1b
     version: null
     source:
-      Git: https://github.com/pulp-platform/cv32e40p.git
+      Git: https://github.com/FondazioneChipsIT/cv32e40p.git
     dependencies:
     - common_cells
     - fpnew
@@ -327,7 +327,7 @@ packages:
     - tech_cells_generic
     - timer_unit
   pulp_soc:
-    revision: a6967f9d654f1754e0564f9947e3a88409747ab7
+    revision: e202b6ec2111dbc99e81fcb159f4fc5cc8f3b281
     version: null
     source:
       Git: https://github.com/FondazioneChipsIT/pulp_soc.git
