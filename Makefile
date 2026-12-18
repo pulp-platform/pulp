@@ -213,14 +213,20 @@ GVSOC_L1_SIZE ?= 0x00040000
 # Cluster DMA: mchan | idma
 GVSOC_DMA     ?= idma
 
+# Network tolerance of the venv installs. The bundled pip of python3.12 (23.x) cannot resume
+# a cut-off download, so it only gets more connection retries and a longer timeout; once
+# upgraded, pip also resumes truncated downloads (--resume-retries, pip >= 25.1).
+PIP_NET_FLAGS ?= --retries 10 --timeout 60
+
 gvsoc_venv:
 	rm -rf $(VENV) && \
 	python3.12 -m venv $(VENV) && \
-	$(VENV)/bin/python -m pip install -U pip && \
-	$(VENV)/bin/python -m pip install -r gvsoc/requirements.txt && \
-	$(VENV)/bin/python -m pip install -r gvsoc/gvrun/requirements.txt && \
-    $(VENV)/bin/python -m pip install -r gvsoc/config_tree/requirements.txt && \
-    $(VENV)/bin/python -m pip install -r gvsoc/core/requirements.txt
+	$(VENV)/bin/python -m pip install $(PIP_NET_FLAGS) -U pip && \
+	$(VENV)/bin/python -m pip install $(PIP_NET_FLAGS) --resume-retries 10 \
+	    -r gvsoc/requirements.txt \
+	    -r gvsoc/gvrun/requirements.txt \
+	    -r gvsoc/config_tree/requirements.txt \
+	    -r gvsoc/core/requirements.txt
 
 gvsoc:
 	git clone $(GVSOC_URL); \
