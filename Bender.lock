@@ -239,7 +239,7 @@ packages:
       Git: https://github.com/pulp-platform/icache-intc.git
     dependencies: []
   idma:
-    revision: d4055a485a5b86718bda7a1aa46eb0945529ae44
+    revision: 0f0cfd4889c797f116d493f72207ce3272a8ca2d
     version: null
     source:
       Git: https://github.com/FondazioneChipsIT/iDMA.git
@@ -296,7 +296,7 @@ packages:
     dependencies:
     - axi_slice
   pulp_cluster:
-    revision: 60da78559d6446eeb71b968d0b707ee709bf8a6c
+    revision: 3f582046915cbdfa8976f85583c5aa319cddaac6
     version: null
     source:
       Git: https://github.com/FondazioneChipsIT/pulp_cluster.git
