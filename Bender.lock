@@ -296,7 +296,7 @@ packages:
     dependencies:
     - axi_slice
   pulp_cluster:
-    revision: a5da73492b1fe4cdb42082481b4f2b4384e75049
+    revision: 60da78559d6446eeb71b968d0b707ee709bf8a6c
     version: null
     source:
       Git: https://github.com/FondazioneChipsIT/pulp_cluster.git
