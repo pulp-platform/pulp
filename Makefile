@@ -193,8 +193,8 @@ import_bootcode:
 # continuous integration on jenkins
 all: checkout build install vopt sdk
 
-PULP_SDK_REMOTE := https://github.com/pulp-platform/pulp-sdk.git
-PULP_SDK_COMMIT := 783f342093916e05adbd05d1bef0759037b0f580
+PULP_SDK_REMOTE := https://github.com/FondazioneChipsIT/pulp-sdk.git
+PULP_SDK_COMMIT := 4853c60b069fd7974a092b1eb9531041e8f31bfc
 
 pulp_sdk:
 	git clone ${PULP_SDK_REMOTE}; \
