@@ -14,7 +14,7 @@ dependencies:
   tech_cells_generic: { git: "https://github.com/pulp-platform/tech_cells_generic.git", version: =0.2.6 }
   jtag_pulp:          { git: "https://github.com/pulp-platform/jtag_pulp.git", version: =0.2.0 }
   pulp_soc:           { git: "https://github.com/FondazioneChipsIT/pulp_soc.git", rev: "a6967f9d654f1754e0564f9947e3a88409747ab7" }
-  pulp_cluster:       { git: "https://github.com/FondazioneChipsIT/pulp_cluster.git", rev: "3f582046915cbdfa8976f85583c5aa319cddaac6" }
+  pulp_cluster:       { git: "https://github.com/FondazioneChipsIT/pulp_cluster.git", rev: "9b1aa4229a777bf7ca613c16e3f34767519549d5" }
   tbtools:            { git: "https://github.com/pulp-platform/tbtools.git", version: =0.2.1 }
 
 export_include_dirs:

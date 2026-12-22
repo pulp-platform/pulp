@@ -149,8 +149,12 @@ idma_venv:
 	$(VENV)/bin/python -m pip install -U pip && \
 	$(VENV)/bin/python -m pip install -r $(shell ./bender path idma)/requirements.txt
 
+# Register file of the iDMA: one of src/frontend/reg/cfg/<name>.hjson of the
+# iDMA (pulp, magia, generic). PULP Open and the PULP cluster take pulp.
+IDMA_FE_PLATFORM ?= pulp
+
 generate_idma_rtl: idma_venv
-	. "$(VENV)/bin/activate" && $(MAKE) -C $(shell ./bender path idma) idma_hw_all
+	. "$(VENV)/bin/activate" && $(MAKE) -C $(shell ./bender path idma) idma_hw_all IDMA_FE_PLATFORM=$(IDMA_FE_PLATFORM)
 
 .PHONY: build
 ## Build the RTL model for vsim
